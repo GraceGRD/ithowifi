@@ -223,12 +223,12 @@ bool resetLogConfig()
 
 bool loadHADiscConfig(const char *location)
 {
-  return loadConfigFile(location, "usehsdiscconfb", "/hadisc.json", 8192, "hadiscconfig", haDiscConfig);
+  return loadConfigFile(location, "usehsdiscconfb", "/hadisc.json", 16384, "hadiscconfig", haDiscConfig);
 }
 
 bool saveHADiscConfig(const char *location)
 {
-  return saveConfigFile(location, "/hadisc.json", 8192, "hadiscconfig", haDiscConfig);
+  return saveConfigFile(location, "/hadisc.json", 16384, "hadiscconfig", haDiscConfig);
 }
 
 bool resetHADiscConfig()
